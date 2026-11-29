@@ -17,12 +17,6 @@
     ],
     "minimum-stability": "stable",
     "prefer-stable": true,
-    "repositories": [
-        {
-            "type": "vcs",
-            "url": "https://github.com/msstc4php/vo-base"
-        }
-    ],
     "require": {
         "ext-mbstring": "*",
         "lib-pcre": ">=10.40",

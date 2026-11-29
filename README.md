@@ -13,18 +13,8 @@ Status: stable since 1.0.0; see "Backward compatibility" for what 1.x promises.
 
 ## Install
 
-Not on Packagist yet; register the GitHub repositories:
-
-```json
-{
-    "repositories": [
-        { "type": "vcs", "url": "https://github.com/msstc4php/vo-base" },
-        { "type": "vcs", "url": "https://github.com/msstc4php/vo-documents" }
-    ],
-    "require": {
-        "msstc4php/vo-documents": "^1.0"
-    }
-}
+```bash
+composer require msstc4php/vo-documents:^1.0
 ```
 
 Runtime requirements: `msstc4php/vo-base ^1.4`, `ext-mbstring`, `lib-pcre >=10.40` (the `\p{sc=Latin}` script
